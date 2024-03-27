@@ -1,5 +1,10 @@
 # Welcome to the G499 wiki!
-What I'm making:
+This project is part of an independent study I'm doing as an undergrad at the University of Baltimore, where I'm making a multi-user XR application for the HoloLens 2 using MRTK3. My goal is to make a functioning application and hopefully synthesize a digestible knowledgebase for future XR developers.
+
+To skip to the tutorials, see [Starting Up](https://github.com/notaboxofjuice/G499/wiki/Starting-Up).
+For more details on this project, read on.
+
+# What I'm making
 - XR application, specifically targeting the Microsoft HoloLens 2
 - Multi-user capabilities using Unity Relay and Netcode for Game Objects (NGO), allowing multiple users to play in the same augmented space at once
 - It’s an augmented reality TTRPG app that will allow users to play with virtual minis, battle environments, and dice.
