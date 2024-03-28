@@ -22,7 +22,7 @@ Download the latest build of the emulator from the [HoloLens 2 Emulator archive]
 1. Go to **File > Open** or press **Ctrl + O** to open the `.sln` generated when you built your Unity project.
     - You might get a message about enabling developer mode, which you'll need to enable or the debug bootstrapper will fail. [Enable your device for development](https://learn.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development)
 1. Look along the top at your Debug settings and make sure:
-    - **Platform** is either **x86** or **x64**
+    - **Platform** is either **x86** or **x64**, **whichever matches your build settings**
     - **Target device** is the desired version of the **HoloLens 2 Emulator**
 1. Go to **Debug > Start Debugging** or press **F5** to launch the app.
 
