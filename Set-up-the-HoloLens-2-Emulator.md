@@ -27,3 +27,5 @@ Download the latest build of the emulator from the [HoloLens 2 Emulator archive]
 1. Go to **Debug > Start Debugging** or press **F5** to launch the app.
 
 It takes a while to launch so do some wrist stretches while you wait and don't shut down the emulator until you're done debugging.
+
+For controls, see [Basic emulator input](https://learn.microsoft.com/en-us/windows/mixed-reality/develop/advanced-concepts/using-the-hololens-emulator#basic-emulator-input)
