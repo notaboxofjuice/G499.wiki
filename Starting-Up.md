@@ -29,6 +29,8 @@ I’ve found more descriptive tutorials for previous versions of MRTK, but it’
 
 - Project setup with Dilmer Valecillos (YouTube video): [MRTK 3 Mixed Reality Toolkit Is Here !](https://youtu.be/mkDwCW62vRo?si=nokRuMmaJyKHbPtd)
 
+- Deploying: [Deploying to HoloLens 2](https://learn.microsoft.com/en-us/windows/mixed-reality/mrtk-unity/mrtk3-overview/test-and-deploy/hololens2-deployment)
+
 ## Multi-user capabilities
 
 The official tutorials use Unity 2020, MRTK 2.7, and Photon PUN, all of which will be phased out sooner than later and don’t meet the project spec.
