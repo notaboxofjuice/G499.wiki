@@ -4,12 +4,17 @@ This project is part of an independent study I'm doing as an undergrad at the Un
 To skip to the tutorials, see [Starting Up](https://github.com/notaboxofjuice/G499/wiki/Starting-Up).
 For more details on this project, read on.
 
-# What I'm making
+<details>
+<summary>What I'm making</summary>
+
 - XR application, specifically targeting the Microsoft HoloLens 2
 - Multi-user capabilities using Unity Relay and Netcode for Game Objects (NGO), allowing multiple users to play in the same augmented space at once
 - It’s an augmented reality TTRPG app that will allow users to play with virtual minis, battle environments, and dice.
+</details>
 
-## Primary Objectives
+<details>
+<summary>Primary Objectives</summary>
+
 _💡 Most important things to accomplish. On completion, the app manages minis, environments, and dice. Users manage campaigns, rulebooks, and encounters._
 
 - XR application that runs on HoloLens 2
@@ -24,7 +29,11 @@ _💡 Most important things to accomplish. On completion, the app manages minis,
     - 2 enemy minis
     - 2 battle environments
     - 2 dice sets
-## Secondary Objectives
+</details>
+
+<details>
+<summary>Secondary Objectives</summary>
+
 _💡 Only to be worked on once every above objective is complete. On completion, the app now optionally manages the basics of D&D 5e combat systems. Users manage campaigns and non-combat encounters._
 
 - Initiative
@@ -44,7 +53,11 @@ _💡 Only to be worked on once every above objective is complete. On completion
     - Indicate whether it resulted in a hit or miss based on AC
 - Damage Rolls
     - Provide options for standard weapon damage dice (d4, d6, d8, etc.) with modifier addition.
-## Tertiary Objectives
+</details>
+<details>
+<summary>Tertiary Objectives</summary>
+
 _💡 Highly unlikely to be accomplished this semester._
 
 - Mod support that allows users to load custom minis, environments, and dice sets via AssetBundles.
+</details>
