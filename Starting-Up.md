@@ -14,8 +14,7 @@ I’ve found more descriptive tutorials for previous versions of MRTK, but it’
 - The following packages via the [Mixed Reality Feature Tool](https://learn.microsoft.com/en-us/windows/mixed-reality/develop/unity/welcome-to-mr-feature-tool):
   - Platform Support → Mixed Reality OpenXR Plugin
   - Spatial Audio → Microsoft Spatializer (Optional, but recommended)
-  - MRTK3 → MRTK Input
-  - MRTK3 → MRTK UX Components (standard *and* non-canvas)
+  - MRTK3 → Select All (I'd really only uncheck things if you know what you're doing)
 
 ## Base tutorials
 
