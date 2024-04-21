@@ -9,6 +9,8 @@ I’ve found more descriptive tutorials for previous versions of MRTK, but it’
   - Desktop development with C++
   - Universal Windows Platform (UWP) development
   - Game development with Unity (if planning to use Unity)
+  - USB Device Connectivity
+  - C++ (v142) UWP Tools
 - Windows 10 SDK 10.0.18362.0 or later
 - Unity Hub with Unity 2021.3.21f1 or newer installed
 - The following packages via the [Mixed Reality Feature Tool](https://learn.microsoft.com/en-us/windows/mixed-reality/develop/unity/welcome-to-mr-feature-tool):
